@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:padding="10dp"
+    tools:context=".Profile">
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Profile"
+        android:textColor="#0E1F73"
+        android:textSize="30sp"
+        android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/username"
+        android:layout_marginTop="30dp"
+        android:padding="10dp"
+        android:layout_width="390dp"
+        android:layout_height="80dp"
+        android:gravity="center"
+        android:background="@drawable/inputbuttons"
+        android:textSize="18sp"
+        android:drawableLeft="@drawable/admin"
+        android:hint="Enter your Username"
+        android:inputType="textPersonName"/>
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_marginTop="15dp"
+        android:layout_width="390dp"
+        android:layout_height="80dp"
+        android:padding="10dp"
+        android:gravity="center"
+        android:background="@drawable/inputbuttons"
+        android:drawableLeft="@drawable/lock"
+        android:textSize="18sp"
+        android:hint="Enter Email"
+        android:inputType="textEmailAddress"/>
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_marginTop="15dp"
+        android:layout_width="390dp"
+        android:layout_height="80dp"
+        android:padding="10dp"
+        android:gravity="center"
+        android:background="@drawable/inputbuttons"
+        android:drawableLeft="@drawable/lock"
+        android:textSize="18sp"
+        android:hint="enter Password"
+        android:inputType="textPassword"/>
+
+    <EditText
+        android:id="@+id/phone"
+        android:layout_marginTop="15dp"
+        android:layout_width="390dp"
+        android:layout_height="80dp"
+        android:padding="10dp"
+        android:gravity="center"
+        android:background="@drawable/inputbuttons"
+        android:drawableLeft="@drawable/lock"
+        android:textSize="18sp"
+        android:hint="enter phone no"
+        android:inputType="phone"/>
+
+    <Button
+        android:id="@+id/loginButton"
+        android:layout_marginTop="30dp"
+        android:layout_width="300dp"
+        android:layout_height="60dp"
+        android:text="Submit"
+        android:textSize="20sp"
+        android:textColor="#ffffff"
+        android:background="@drawable/custombuttons"/>
+
+</LinearLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+   >
+
+    <ImageView
+        android:layout_marginTop="20sp"
+        android:layout_width="match_parent"
+        android:layout_height="300sp"
+        android:src="@drawable/chatting"/>
+
+    <EditText
+        android:layout_marginTop="20sp"
+        android:layout_width="match_parent"
+        android:layout_height="50sp"
+        android:hint="type something....."
+        android:gravity="center"
+        android:inputType="text"
+        android:background="@drawable/inputbuttons"
+        android:id="@+id/edittext"
+        />
+
+
+        <Button
+            android:layout_margin="30sp"
+            android:layout_width="150sp"
+            android:layout_height="wrap_content"
+            android:text="speak"
+            android:textColor="#ffffff"
+            android:textSize="24sp"
+            android:id="@+id/button"
+            android:background="@drawable/custombuttons"
+            />
+
+
+
+
+</LinearLayout>
